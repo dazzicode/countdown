@@ -666,6 +666,7 @@ onUnmounted(() => {
   font-weight: 700;
   line-height: 0.86;
   letter-spacing: -0.055em;
+  padding-inline: 0.1em;
   font-variant-numeric: tabular-nums;
   background: linear-gradient(180deg, #ffffff 18%, #f5ece8 68%, #ffc6d1 100%);
   -webkit-background-clip: text;
@@ -723,7 +724,7 @@ onUnmounted(() => {
 .time-caption {
   margin-top: 6px;
   font-family: 'JetBrains Mono', 'Zen Kaku Gothic New', monospace;
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: 0.24em;
   color: var(--text-mist);
 }
@@ -777,7 +778,7 @@ onUnmounted(() => {
 
 .journey-percent {
   font-family: 'JetBrains Mono', 'Zen Kaku Gothic New', monospace;
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.2em;
   color: var(--text-mist);
 }
@@ -801,7 +802,7 @@ onUnmounted(() => {
   justify-content: space-between;
   margin-bottom: 6px;
   font-family: 'JetBrains Mono', 'Zen Kaku Gothic New', monospace;
-  font-size: 10px;
+  font-size: 15px;
   letter-spacing: 0.2em;
   color: var(--text-mist);
 }
