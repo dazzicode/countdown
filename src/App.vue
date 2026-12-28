@@ -191,8 +191,10 @@ onUnmounted(() => {
         <defs>
           <linearGradient id="fujiStroke" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" stop-color="#ffb7c5" stop-opacity="0" />
-            <stop offset="50%" stop-color="#ffb7c5" stop-opacity="0.22" />
-            <stop offset="72%" stop-color="#e63946" stop-opacity="0.32" />
+            <stop offset="35%" stop-color="#ffb7c5" stop-opacity="0.35" />
+            <stop offset="55%" stop-color="#ffb7c5" stop-opacity="0.65" />
+            <stop offset="72%" stop-color="#ff4d5a" stop-opacity="0.9" />
+            <stop offset="88%" stop-color="#e63946" stop-opacity="0.55" />
             <stop offset="100%" stop-color="#e63946" stop-opacity="0" />
           </linearGradient>
           <linearGradient id="fujiFill" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -205,9 +207,12 @@ onUnmounted(() => {
           fill="url(#fujiFill)"
         />
         <path
+          class="fuji-ridge"
           d="M0 220 C240 218, 520 205, 760 158 C885 132, 955 72, 1005 34 C1020 24, 1044 24, 1060 34 C1110 72, 1185 134, 1315 170 C1365 184, 1405 194, 1440 202"
           stroke="url(#fujiStroke)"
-          stroke-width="1.25"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          vector-effect="non-scaling-stroke"
         />
       </svg>
     </div>
@@ -513,6 +518,14 @@ onUnmounted(() => {
   bottom: 0;
   width: 100%;
   height: clamp(130px, 22vh, 220px);
+  overflow: visible;
+}
+
+.fuji-ridge {
+  filter:
+    drop-shadow(0 0 6px rgba(255, 183, 197, 0.75))
+    drop-shadow(0 0 16px rgba(230, 57, 70, 0.7))
+    drop-shadow(0 0 28px rgba(230, 57, 70, 0.4));
 }
 
 /* Pétalas de sakura flutuantes */
