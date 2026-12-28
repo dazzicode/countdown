@@ -36,3 +36,6 @@ git subtree push --prefix dist origin gh-pages
 
 ### 4. Conferir no GitHub
 No repositório, acesse **Settings → Pages** e confirme que **Source** está configurado como **Deploy from a branch**, selecionando a branch **`gh-pages`** e a pasta **`/ (root)`**.
+
+
+### Versao: 1.0.1-jp
